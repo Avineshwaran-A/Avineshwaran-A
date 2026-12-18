@@ -1,44 +1,39 @@
-# Hi there, I'm Avineshwaran A 👋
+# Hi, I'm Avineshwaran A 👋
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7F77DD&width=435&lines=Python+Developer;IoT+Builder;Raspberry+Pi+Enthusiast)
+I am a software developer who enjoys building practical applications and learning new technologies. I work across Python, TypeScript, JavaScript, web development, desktop apps, and IoT.
 
----
+## What I do
 
-## About me
+- Build useful web and desktop applications
+- Explore Python and automation
+- Work on healthcare, security, and data-analysis projects
+- Keep learning through hands-on projects
 
-- 🔭 Building IoT & Raspberry Pi projects
-- 🌱 Learning Python, embedded systems & automation
-- 🛠️ Working with RFID/UHF modules
-- 📍 Tamil Nadu, India
-- 💬 Ask me about Python, Raspberry Pi, RFID/UHF
-- 📫 Reach me: [GitHub](https://github.com/Avineshwaran-A)
+## Skills
 
----
+**Languages:** Python, TypeScript, JavaScript, Go, GDScript
 
-## Tech stack
+**Web:** HTML, CSS, React
+**Tools:** Git, Linux, Docker
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberry-pi&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## Featured projects
 
----
+| Project | About |
+|---|---|
+| [Tessera](https://github.com/Avineshwaran-A/Tessera) | Desktop visual workspace with nested boards |
+| [OSkills](https://github.com/Avineshwaran-A/OSkills) | Project for developing and organizing skills |
+| [TenantOS](https://github.com/Avineshwaran-A/TenantOS) | JavaScript application project |
+| [Healthcare-Patient-Portal](https://github.com/Avineshwaran-A/Healthcare-Patient-Portal) | Patient healthcare portal |
+| [Patient-Healthcare-Portal](https://github.com/Avineshwaran-A/Patient-Healthcare-Portal) | Healthcare portal application |
+| [My-Portfolio](https://github.com/Avineshwaran-A/My-Portfolio) | Personal portfolio website |
+| [Threat-Detection-System](https://github.com/Avineshwaran-A/Threat-Detection-System) | System for threat detection |
+| [Water-Quality-Analysis](https://github.com/Avineshwaran-A/Water-Quality-Analysis) | Data analysis project for water quality |
+| [Smart-Resource-Framework-Allocation](https://github.com/Avineshwaran-A/Smart-Resource-Framework-Allocation) | Python project for smart resource allocation |
+| [MediaApp](https://github.com/Avineshwaran-A/MediaApp) | Media application |
+| [Dungeons-and-Fighter](https://github.com/Avineshwaran-A/Dungeons-and-Fighter) | Game project built with GDScript |
 
-## Projects
+## GitHub
 
-| Project | Description |
-|---------|-------------|
-| [PiTemp](https://github.com/Avineshwaran-A/PiTemp) | Real-time Raspberry Pi temperature monitor |
-| [RFIDUHF](https://github.com/Avineshwaran-A/RFIDUHF) | Python interface for RFID/UHF modules |
-| [Python_Project_Training](https://github.com/Avineshwaran-A/Python_Project_Training) | Step-by-step Python projects |
+I am always open to learning, improving, and collaborating.
 
----
-
-## GitHub stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Avineshwaran-A&show_icons=true&theme=tokyonight&hide_border=true)
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Avineshwaran-A&theme=tokyonight&hide_border=true)
-
----
-
-*Built with curiosity and Python* 🐍
+![Avineshwaran's GitHub stats](https://github-readme-stats.vercel.app/api?username=Avineshwaran-A&show_icons=true&theme=transparent&hide_border=true)
